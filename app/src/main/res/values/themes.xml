@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Nova" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nova_primary</item>
+        <item name="colorPrimaryDark">@color/nova_primary_dark</item>
+        <item name="colorOnPrimary">@color/nova_on_primary</item>
+        <item name="colorSecondary">@color/nova_gold</item>
+        <item name="colorSurface">@color/nova_surface</item>
+        <item name="colorSurfaceVariant">@color/nova_surface_variant</item>
+        <item name="colorOutlineVariant">@color/nova_outline</item>
+        <item name="android:colorBackground">@color/nova_paper</item>
+        <item name="android:textColorPrimary">@color/nova_text</item>
+        <item name="android:textColorSecondary">@color/nova_text_secondary</item>
+        <item name="android:windowBackground">@color/nova_surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Nova.BottomSheet</item>
+    </style>
+
+    <style name="Theme.Nova.Settings" parent="Theme.Nova">
+        <item name="android:windowBackground">@color/nova_paper</item>
+    </style>
+
+    <style name="ThemeOverlay.Nova.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Nova.BottomSheet</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <style name="Widget.Nova.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/nova_surface</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Nova.Sheet</item>
+    </style>
+
+    <style name="ShapeAppearance.Nova.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+    </style>
+    <style name="Theme.Nova.Editor" parent="Theme.Nova">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+</resources>

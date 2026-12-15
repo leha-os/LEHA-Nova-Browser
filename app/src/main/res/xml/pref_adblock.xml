@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:key="adblock" app:title="@string/adblock_global" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="yt_ad_skip" app:title="@string/yt_ad_skip" app:summary="@string/yt_ad_skip_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <MultiSelectListPreference app:key="filter_lists" app:title="@string/filter_lists" app:defaultValue="@array/default_filters" app:iconSpaceReserved="false" />
+    <Preference app:key="update_filters" app:title="@string/update_filters" app:iconSpaceReserved="false" />
+    <Preference app:key="blocked_stats" app:title="@string/blocked_stats" app:selectable="false" app:iconSpaceReserved="false" />
+</PreferenceScreen>

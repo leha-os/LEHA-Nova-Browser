@@ -1,0 +1,2 @@
+article p, main p, p { line-height: 1.8 !important; letter-spacing: .015em !important; }
+::selection { background: #ffdf86 !important; color: #142136 !important; }

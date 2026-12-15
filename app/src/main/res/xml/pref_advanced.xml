@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference app:key="freeze_minutes" app:title="@string/freeze_tabs" app:defaultValue="3"
+        app:entries="@array/freeze_names" app:entryValues="@array/freeze_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="max_tabs" app:title="@string/max_tabs" app:defaultValue="50"
+        app:entries="@array/max_tabs_values" app:entryValues="@array/max_tabs_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+</PreferenceScreen>

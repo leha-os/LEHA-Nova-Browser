@@ -1,0 +1,4 @@
+-keep class com.leha.nova.** { *; }
+-keepattributes JavascriptInterface
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
+-dontwarn org.slf4j.**

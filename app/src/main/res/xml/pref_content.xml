@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:key="javascript" app:title="@string/javascript" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="popups" app:title="@string/allow_popups" app:defaultValue="false" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="third_party_cookies" app:title="@string/third_party_cookies" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="ua_mode" app:title="@string/ua_title" app:defaultValue="mobile"
+        app:entries="@array/ua_names" app:entryValues="@array/ua_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <EditTextPreference app:key="custom_ua" app:title="@string/ua_custom" app:iconSpaceReserved="false" />
+    <Preference app:key="manage_sites" app:title="@string/pref_sites" app:summary="@string/pref_sites_sum" app:iconSpaceReserved="false" />
+</PreferenceScreen>

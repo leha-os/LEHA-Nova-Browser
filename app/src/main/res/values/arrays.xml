@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="search_engine_names">
+        <item>Google</item><item>Bing</item><item>DuckDuckGo</item><item>Cốc Cốc</item><item>Brave Search</item><item>Yandex</item><item>@string/custom</item>
+    </string-array>
+    <string-array name="search_engine_values" translatable="false">
+        <item>google</item><item>bing</item><item>duckduckgo</item><item>coccoc</item><item>brave</item><item>yandex</item><item>custom</item>
+    </string-array>
+    <string-array name="language_names">
+        <item>@string/follow_system</item><item>Tiếng Việt</item><item>English</item>
+    </string-array>
+    <string-array name="language_values" translatable="false">
+        <item>system</item><item>vi</item><item>en</item>
+    </string-array>
+    <string-array name="freeze_names">
+        <item>@string/never</item><item>@string/min_1</item><item>@string/min_3</item><item>@string/min_5</item><item>@string/min_10</item><item>@string/min_30</item>
+    </string-array>
+    <string-array name="freeze_values" translatable="false">
+        <item>0</item><item>1</item><item>3</item><item>5</item><item>10</item><item>30</item>
+    </string-array>
+    <string-array name="max_tabs_values" translatable="false">
+        <item>10</item><item>20</item><item>50</item><item>100</item><item>200</item>
+    </string-array>
+    <string-array name="ua_names">
+        <item>@string/ua_mobile</item><item>@string/ua_ipad</item><item>@string/ua_desktop</item><item>@string/ua_fold</item><item>iPhone</item><item>Pixel 9</item><item>Galaxy S24</item><item>@string/ua_custom</item>
+    </string-array>
+    <string-array name="ua_values" translatable="false">
+        <item>mobile</item><item>ipad</item><item>desktop</item><item>fold</item><item>iPhone</item><item>Pixel 9</item><item>Galaxy S24</item><item>custom</item>
+    </string-array>
+    <string-array name="default_filters" translatable="false">
+        <item>easylist</item><item>easyprivacy</item><item>abpvn</item>
+    </string-array>
+    <string-array name="dark_names">
+        <item>@string/follow_system</item><item>@string/on</item><item>@string/off</item><item>@string/by_schedule</item>
+    </string-array>
+    <string-array name="dark_values" translatable="false">
+        <item>system</item><item>on</item><item>off</item><item>schedule</item>
+    </string-array>
+    <string-array name="hours" translatable="false">
+        <item>0</item><item>1</item><item>2</item><item>3</item><item>4</item><item>5</item><item>6</item><item>7</item><item>8</item><item>9</item><item>10</item><item>11</item>
+        <item>12</item><item>13</item><item>14</item><item>15</item><item>16</item><item>17</item><item>18</item><item>19</item><item>20</item><item>21</item><item>22</item><item>23</item>
+    </string-array>
+    <string-array name="accent_names">
+        <item>@string/color_pine</item>
+        <item>@string/color_blue</item><item>@string/color_purple</item><item>@string/color_green</item><item>@string/color_red</item><item>@string/color_orange</item><item>@string/color_teal</item><item>@string/color_pink</item>
+    </string-array>
+    <string-array name="accent_values" translatable="false">
+        <item>#106951</item>
+        <item>#2B6BEA</item><item>#7B5CFF</item><item>#0F9D58</item><item>#E8453C</item><item>#FF6D00</item><item>#00A3BF</item><item>#C2185B</item>
+    </string-array>
+    <string-array name="bar_height_names">
+        <item>@string/smaller</item><item>@string/normal</item><item>@string/taller</item>
+    </string-array>
+    <string-array name="bar_height_values" translatable="false">
+        <item>small</item><item>normal</item><item>tall</item>
+    </string-array>
+    <string-array name="button_names">
+        <item>@string/btn_home</item><item>@string/btn_back</item><item>@string/btn_forward</item><item>@string/btn_reload</item><item>@string/btn_newtab</item>
+        <item>@string/btn_tabs</item><item>@string/btn_ai</item><item>@string/btn_split</item><item>@string/btn_shield</item><item>@string/btn_menu</item>
+    </string-array>
+    <string-array name="button_values" translatable="false">
+        <item>home</item><item>back</item><item>forward</item><item>reload</item><item>newtab</item><item>tabs</item><item>ai</item><item>split</item><item>shield</item><item>menu</item>
+    </string-array>
+    <string-array name="default_buttons" translatable="false">
+        <item>home</item><item>reload</item><item>newtab</item><item>tabs</item><item>menu</item>
+    </string-array>
+    <string-array name="ai_effort_names">
+        <item>@string/effort_low</item><item>@string/effort_medium</item><item>@string/effort_high</item>
+    </string-array>
+    <string-array name="ai_effort_values" translatable="false">
+        <item>low</item><item>medium</item><item>high</item>
+    </string-array>
+    <string-array name="ai_language_names">
+        <item>@string/follow_app</item><item>Tiếng Việt</item><item>English</item>
+    </string-array>
+    <string-array name="ai_language_values" translatable="false">
+        <item>auto</item><item>vi</item><item>en</item>
+    </string-array>
+    <string-array name="doh_names">
+        <item>@string/off</item><item>Cloudflare 1.1.1.1</item><item>Google 8.8.8.8</item><item>AdGuard DNS</item><item>Quad9</item>
+    </string-array>
+    <string-array name="doh_values" translatable="false">
+        <item>off</item><item>cloudflare</item><item>google</item><item>adguard</item><item>quad9</item>
+    </string-array>
+</resources>

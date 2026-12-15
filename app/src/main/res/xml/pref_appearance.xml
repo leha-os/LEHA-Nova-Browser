@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference app:key="dark_mode" app:title="@string/dark_mode" app:defaultValue="system"
+        app:entries="@array/dark_names" app:entryValues="@array/dark_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="dark_from" app:title="@string/dark_from" app:defaultValue="19"
+        app:entries="@array/hours" app:entryValues="@array/hours" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="dark_to" app:title="@string/dark_to" app:defaultValue="6"
+        app:entries="@array/hours" app:entryValues="@array/hours" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="accent" app:title="@string/accent_color" app:defaultValue="#106951"
+        app:entries="@array/accent_names" app:entryValues="@array/accent_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <EditTextPreference app:key="home_wallpaper" app:title="@string/home_wallpaper" app:summary="@string/home_wallpaper_sum" app:iconSpaceReserved="false" />
+</PreferenceScreen>

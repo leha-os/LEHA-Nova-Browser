@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:key="bar_bottom" app:title="@string/bar_bottom" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="bar_height" app:title="@string/bar_height" app:defaultValue="normal"
+        app:entries="@array/bar_height_names" app:entryValues="@array/bar_height_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <MultiSelectListPreference app:key="toolbar_buttons" app:title="@string/toolbar_buttons" app:summary="@string/toolbar_buttons_sum"
+        app:entries="@array/button_names" app:entryValues="@array/button_values" app:defaultValue="@array/default_buttons" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="swipe_tabs" app:title="@string/swipe_tabs" app:summary="@string/swipe_tabs_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="pull_refresh" app:title="@string/pull_refresh" app:defaultValue="true" app:iconSpaceReserved="false" />
+</PreferenceScreen>

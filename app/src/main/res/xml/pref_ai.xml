@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditTextPreference app:key="gemini_key" app:title="@string/ai_key" app:iconSpaceReserved="false" />
+    <Preference app:key="ai_get_key" app:title="@string/ai_get_key" app:summary="aistudio.google.com" app:iconSpaceReserved="false" />
+    <EditTextPreference app:key="gemini_model" app:title="@string/ai_model" app:defaultValue="gemini-flash-latest" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="ai_effort" app:title="@string/ai_effort" app:defaultValue="medium"
+        app:entries="@array/ai_effort_names" app:entryValues="@array/ai_effort_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    <ListPreference app:key="ai_language" app:title="@string/ai_language" app:defaultValue="auto"
+        app:entries="@array/ai_language_names" app:entryValues="@array/ai_language_values" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+</PreferenceScreen>

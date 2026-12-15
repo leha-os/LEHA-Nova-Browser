@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:key="background_play" app:title="@string/background_play" app:summary="@string/background_play_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="auto_pip" app:title="@string/auto_pip" app:summary="@string/auto_pip_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+</PreferenceScreen>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference app:key="doh" app:title="@string/doh" app:summary="@string/doh_sum" app:defaultValue="off"
+        app:entries="@array/doh_names" app:entryValues="@array/doh_values" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="https_upgrade" app:title="@string/https_upgrade" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="block_external" app:title="@string/block_external" app:summary="@string/block_external_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="clear_on_exit" app:title="@string/clear_on_exit" app:summary="@string/clear_on_exit_sum" app:defaultValue="false" app:iconSpaceReserved="false" />
+    <PreferenceCategory app:title="@string/clear_data" app:iconSpaceReserved="false">
+        <Preference app:key="clear_cache" app:title="@string/clear_cache" app:iconSpaceReserved="false" />
+        <Preference app:key="clear_cookies" app:title="@string/clear_cookies" app:iconSpaceReserved="false" />
+        <Preference app:key="clear_history" app:title="@string/clear_history" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

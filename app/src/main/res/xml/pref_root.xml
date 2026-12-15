@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <Preference app:key="screen_general" app:title="@string/pref_general" app:summary="@string/pref_general_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_advanced" app:title="@string/pref_advanced" app:summary="@string/pref_advanced_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_content" app:title="@string/pref_content" app:summary="@string/pref_content_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_backup" app:title="@string/pref_backup" app:summary="@string/pref_backup_sum" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <Preference app:key="screen_adblock" app:title="@string/pref_adblock" app:summary="@string/pref_adblock_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_downloads" app:title="@string/pref_downloads" app:summary="@string/pref_downloads_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_media" app:title="@string/pref_media" app:summary="@string/pref_media_sum" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <Preference app:key="screen_appearance" app:title="@string/pref_appearance" app:summary="@string/pref_appearance_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_layout" app:title="@string/pref_layout" app:summary="@string/pref_layout_sum" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <Preference app:key="screen_proxy" app:title="@string/pref_proxy" app:summary="@string/pref_proxy_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_ai" app:title="@string/pref_ai" app:summary="@string/pref_ai_sum" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <Preference app:key="screen_privacy" app:title="@string/pref_privacy" app:summary="@string/pref_privacy_sum" app:iconSpaceReserved="false" />
+        <Preference app:key="screen_security" app:title="@string/pref_security" app:summary="@string/pref_security_sum" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:iconSpaceReserved="false">
+        <Preference app:key="screen_about" app:title="@string/pref_about" app:summary="@string/pref_about_sum" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

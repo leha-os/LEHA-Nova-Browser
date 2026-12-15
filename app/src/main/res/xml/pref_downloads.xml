@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:key="warn_mobile" app:title="@string/warn_mobile" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="block_apk" app:title="@string/block_apk" app:summary="@string/block_apk_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="min_video_filter" app:title="@string/min_video_filter" app:summary="@string/min_video_filter_sum" app:defaultValue="true" app:iconSpaceReserved="false" />
+</PreferenceScreen>

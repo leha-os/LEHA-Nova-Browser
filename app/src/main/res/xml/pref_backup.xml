@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference app:key="export_backup" app:title="@string/export_backup" app:summary="@string/export_backup_sum" app:iconSpaceReserved="false" />
+    <Preference app:key="import_backup" app:title="@string/import_backup" app:summary="@string/import_backup_sum" app:iconSpaceReserved="false" />
+</PreferenceScreen>

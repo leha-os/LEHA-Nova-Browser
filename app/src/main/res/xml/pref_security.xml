@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:key="pin_enabled" app:title="@string/pin_lock" app:summary="@string/pin_lock_sum" app:defaultValue="false" app:iconSpaceReserved="false" />
+    <Preference app:key="change_pin" app:title="@string/change_pin" app:dependency="pin_enabled" app:iconSpaceReserved="false" />
+    <SwitchPreferenceCompat app:key="biometric" app:title="@string/biometric" app:defaultValue="true" app:dependency="pin_enabled" app:iconSpaceReserved="false" />
+</PreferenceScreen>

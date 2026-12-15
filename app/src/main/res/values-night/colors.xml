@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nova_primary">#82DABE</color>
+    <color name="nova_primary_dark">#59C8A4</color>
+    <color name="nova_primary_soft">#1B3931</color>
+    <color name="nova_paper">#101717</color>
+    <color name="nova_surface">#151E1E</color>
+    <color name="nova_surface_variant">#202B2B</color>
+    <color name="nova_outline">#2A3737</color>
+    <color name="nova_text">#E8F1F0</color>
+    <color name="nova_text_secondary">#A1B3B0</color>
+    <color name="nova_on_primary">#07261E</color>
+</resources>

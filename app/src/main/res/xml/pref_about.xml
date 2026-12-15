@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference app:key="about_app" app:title="Nova LEHA Browser" app:summary="@string/about_tagline" app:selectable="false" app:iconSpaceReserved="false" />
+    <Preference app:key="about_version" app:title="@string/version" app:selectable="false" app:iconSpaceReserved="false" />
+    <Preference app:key="about_author" app:title="@string/author" app:summary="Le Ha" app:selectable="false" app:iconSpaceReserved="false" />
+    <Preference app:key="about_github" app:title="GitHub" app:summary="@string/github_url" app:iconSpaceReserved="false" />
+    <Preference app:key="about_copyright" app:title="© 2026 Le Ha" app:summary="@string/about_license" app:selectable="false" app:iconSpaceReserved="false" />
+</PreferenceScreen>

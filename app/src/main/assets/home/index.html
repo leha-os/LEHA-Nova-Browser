@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src data: content: https:; base-uri 'none'; frame-src 'none'">
+<title>Nova LEHA</title>
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">Nova <b>LEHA</b></div><button id="signature"></button>
+</header>
+<div class="hero">
+  <svg viewBox="0 0 440 170" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="dawn" x1="0" y1=".6" x2="1" y2="0">
+        <stop stop-color="#10463e"/><stop offset=".46" stop-color="#206154"/><stop offset="1" stop-color="#82bca7"/>
+      </linearGradient>
+      <linearGradient id="disk" x2="0" y2="1"><stop stop-color="#fff6d6"/><stop offset="1" stop-color="#f3cc8a"/></linearGradient>
+    </defs>
+    <path fill="url(#dawn)" d="M0 0H440V170H0z"/>
+    <circle cx="354" cy="75" r="42" fill="url(#disk)"/>
+    <path fill="#488c77" d="M115 165C210 137 230 61 290 82S384 59 440 51V170H115Z"/>
+    <path fill="#286d5f" d="M0 140C65 132 80 112 162 128S276 70 358 98Q418 120 440 68V170H0Z"/>
+    <path fill="#154e45" d="M0 142C109 199 168 78 286 119S376 89 440 86V170H0Z"/>
+    <path fill="#103f38" d="M0 150Q140 171 199 143C260 118 384 148 440 100V170H0Z"/>
+    <g stroke="#dff1d4" fill="none" opacity=".27" stroke-width=".65">
+      <path d="M110 160 C240 214 261 56 347 115 S412 96 454 90"/>
+      <path d="M110 162 C240 207 261 62 347 118 S412 99 454 92"/>
+      <path d="M110 164 C240 200 261 68 347 121 S412 102 454 94"/>
+      <path d="M110 166 C240 193 261 74 347 124 S412 105 454 96"/>
+      <path d="M110 168 C240 186 261 80 347 127 S412 108 454 98"/>
+      <path d="M110 170 C240 179 261 86 347 130 S412 111 454 100"/>
+      <path d="M110 172 C240 172 261 92 347 133 S412 114 454 102"/>
+      <path d="M110 174 C240 165 261 98 347 136 S412 117 454 104"/>
+      <path d="M110 176 C240 158 261 104 347 139 S412 120 454 106"/>
+      <path d="M110 178 C240 151 261 110 347 142 S412 123 454 108"/>
+      <path d="M110 180 C240 144 261 116 347 145 S412 126 454 110"/>
+      <path d="M110 182 C240 137 261 122 347 148 S412 129 454 112"/>
+    </g>
+  </svg>
+  <time id="clock"></time><div id="date"></div>
+</div>
+<form id="search" autocomplete="off"><input id="q" type="search" enterkeyhint="go"><button aria-label="Tìm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10A7 7 0 1 1 3 10A7 7 0 1 1 17 10M15 15L21 21"/></svg></button></form>
+<nav><button data-action="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H19Q21 3 21 5V19Q21 21 19 21H5Q3 21 3 19V5Q3 3 5 3ZM9 3V21M5.6 7H6.4M5.6 11H6.4"/></svg><span>Bảng bên</span></button><button data-action="split"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H19Q21 3 21 5V19Q21 21 19 21H5Q3 21 3 19V5Q3 3 5 3ZM3 12H21"/></svg><span>Chia màn</span></button><button data-action="gemini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3Q12 11 20 12Q12 13 11 21Q10 13 2 12Q10 11 11 3ZM19 2V8M16 5H22"/></svg><span>Gemini AI</span></button><button data-action="collections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6Q3 4 5 4H9L12 7H19Q21 7 21 9V18Q21 20 19 20H5Q3 20 3 18ZM3 10H21"/></svg><span>Bộ sưu tập</span></button><button data-action="notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4H5Q3 4 3 6V19Q3 21 5 21H18Q20 21 20 19V12M9 15L10 11L18 3Q19 2 20.5 3.5T21 6L13 14Z"/></svg><span>Ghi chú</span></button></nav>
+<section id="sc">
+<div class="head"><button class="title" data-toggle="shortcuts" id="scTitle"></button><button data-action="addFolder">Tạo thư mục</button><button id="arrange"></button></div>
+<div id="folders"></div><div id="grid"></div>
+</section>
+<section id="pairsSec" class="hidden"><div class="head"><b id="pairsTitle"></b></div><div id="pairs"></div></section>
+<section id="shelf" class="hidden"><div class="head"><b>Bộ sưu tập</b><button data-action="collections">Xem tất cả</button></div><div id="collections"></div></section>
+<section id="notesSec">
+<div class="head"><button class="title" data-toggle="notes" id="notesTitle"></button><button id="addNote"></button></div>
+<div id="notes"></div>
+</section>
+<div id="bubbles"></div>
+<footer><span id="subtitle"></span><span id="ver"></span></footer>
+</main>
+<div id="menu" class="menu hidden"></div>
+<script src="home.js"></script>
+</body></html>
