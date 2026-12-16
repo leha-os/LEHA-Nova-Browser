@@ -1,63 +1,57 @@
-# Nova LEHA Browser 1.3.0
+# Nova LEHA Browser
 
 **by Le Ha**
 
-Trình duyệt Android nhanh, riêng tư, hỗ trợ chia nhiều màn hình trong một cửa sổ, mỗi màn có proxy IP riêng, kèm trợ lý AI.
+A fast, private Android browser built around split-screen panes. Each pane can run its own proxy and its own isolated login session, so several accounts on the same site stay open side by side without leaking into each other.
 
-*A fast, private Android browser with multi-pane split screen, a separate proxy IP per pane and a built-in AI assistant.*
+## Features
 
----
+### Split screen and proxy
+- Split into 1, 2, 3 or 4 panes (horizontal, vertical or grid) with a draggable divider.
+- Per-pane proxy (HTTP, HTTPS or SOCKS5, with username/password) and a per-pane IP check.
+- Isolated login sessions per pane: separate cookies and site storage via WebView multi-profile.
+- Bulk proxy import: `host:port`, `host:port:user:pass`, `socks5://user:pass@host:port`.
+- Long-press a link to open it in the adjacent pane; in split mode links open in the opposite pane by default.
+- Save a tab pair to the home screen and reopen it with the same left/right layout.
 
-## Tính năng chính
+### Tabs
+- Tab manager that scrolls to the current tab, with undo on close and reopen-closed-tab.
+- Background tabs freeze after 3 minutes to save memory.
+- Incognito tabs, swipe the address bar to switch tabs, long-press Back for history.
 
-### Chia màn hình & proxy
-- Chia 1/2/3/4 màn (ngang, dọc, lưới) trong một màn hình, thanh chia kéo để đổi kích thước.
-- Mỗi màn chọn proxy riêng (HTTP/HTTPS/SOCKS5, có user/pass), kiểm tra IP từng màn.
-- Tách phiên đăng nhập mỗi màn (cookie và bộ nhớ riêng, dùng WebView multi-profile).
-- Nhập danh sách proxy hàng loạt: `host:port`, `host:port:user:pass`, `socks5://user:pass@host:port`.
-- Nhấn giữ liên kết → **Mở ở bên cạnh**; khi đang chia màn, liên kết mở ở màn đối diện.
-- **Lưu cặp tab ra Trang chủ** và mở lại đúng trái/phải.
+### Ad blocking (three layers)
+- Domain rules, path rules and CSS element hiding, toggleable per site.
+- EasyList, EasyPrivacy and ABPVN filter lists (plus extras), updated in-app.
+- Shield view: inspect what was blocked (domain and rule), tap to allow and reload.
+- Visual element picker to hide page elements, with multi-region selection.
+- Custom blocklists in two tabs (link/frame and CSS), import/export as `.txt`.
+- Skips YouTube ads and sponsor segments; blocks forced app opens and `.apk` downloads; upgrades HTTP to HTTPS.
 
-### Tab
-- Trình quản lý tab tự cuộn tới tab hiện tại, hoàn tác sau khi đóng, mở lại tab đã đóng.
-- Đóng băng tab nền sau 3 phút để tiết kiệm bộ nhớ.
-- Tab ẩn danh, vuốt thanh địa chỉ để đổi tab, nhấn giữ nút quay lại để xem lịch sử.
+### Media
+- Detects MP4 and M3U8 streams, quality selection, HLS download; small-video filtering; mobile-data warnings.
+- Full screen with 1.0x to 3.0x zoom and swipe controls for seek, volume and brightness; background playback and picture-in-picture.
+- Playback speed, long-press sleep timer (15/30/60 minutes, shown in the notification), per-site speed memory.
 
-### Chặn quảng cáo (3 lớp)
-- Chặn theo tên miền, theo đường dẫn và ẩn phần tử bằng CSS; bật/tắt theo từng trang.
-- Bộ lọc EasyList, EasyPrivacy, ABPVN (và các danh sách bổ sung), cập nhật trong ứng dụng.
-- Lá chắn: xem thành phần đã chặn (tên miền + quy tắc), chạm để cho phép và tải lại.
-- Chọn phần tử trực quan để ẩn (↑/↓, Thử ẩn, + Thêm nhiều vùng).
-- Danh sách chặn riêng 2 tab (Liên kết/Frame và CSS), nhập/xuất `.txt`.
-- Bỏ qua quảng cáo và đoạn tài trợ YouTube; chặn tự mở ứng dụng ngoài và tệp `.apk`; HTTP → HTTPS.
+### Tools
+- Built-in AI assistant (Gemini): summarize, extract key points, translate, explain a selection, fact-check, summarize a link.
+- Read-aloud with language-matched voice, highlight and auto-scroll; reader mode (Light/Sepia/Dark).
+- Full-page screenshot up to 16,000 px, save as PDF, find in page, view source, translate page.
+- Desktop/iPad/custom User-Agent per site; DNS over HTTPS (1.1.1.1 and others).
 
-### Phương tiện
-- Phát hiện MP4/M3U8, chọn chất lượng, tải luồng HLS; lọc video nhỏ; cảnh báo dữ liệu di động.
-- Toàn màn hình: phóng to 1.0–3.0x, vuốt tua/âm lượng/độ sáng; phát nền, hình trong hình.
-- Tốc độ phát, nhấn giữ để hẹn giờ tắt 15/30/60 phút (hiển thị trong thông báo), nhớ tốc độ theo trang.
+### Interface and data
+- Address bar at top or bottom, three heights, configurable buttons; home screen with shortcuts, tab pairs and notes, collapsible to a bubble.
+- Scheduled dark mode, per-site keep-screen-on, accent color, wallpaper; Vietnamese and English UI.
+- Multi-level bookmarks with `.html` import from Chrome/Edge; PIN/fingerprint lock; auto-clear on exit; encrypted `.nova` backup and restore, plus JSON 1.0.0 import.
 
-### Công cụ
-- Trợ lý AI (Gemini): tóm tắt, ý chính, dịch, giải thích đoạn chọn, kiểm chứng, tóm tắt liên kết.
-- Đọc to bài viết (giọng theo ngôn ngữ, tô sáng và cuộn), chế độ đọc (Sáng/Sepia/Tối).
-- Chụp cả trang tới 16.000px, lưu PDF, tìm trong trang, xem mã nguồn, dịch trang.
-- User-Agent máy tính/iPad/tùy chỉnh theo từng trang, DNS qua HTTPS (1.1.1.1…).
+## Build
 
-### Giao diện & dữ liệu
-- Thanh địa chỉ trên/dưới, 3 chiều cao, tùy chọn nút; trang chủ có lối tắt, cặp tab, ghi chú, thu gọn thành bong bóng.
-- Chế độ tối theo lịch, giữ sáng theo trang, màu chủ đạo, hình nền; tiếng Việt/English.
-- Dấu trang nhiều cấp, nhập `.html` từ Chrome/Edge; khóa PIN/vân tay; tự xóa khi thoát; sao lưu và khôi phục tệp mã hóa `.nova`, nhập JSON 1.0.0.
-
----
-
-## Biên dịch
-
-Yêu cầu: JDK 17, Android SDK (platform 35, build-tools 35.0.0).
+Requirements: JDK 17, Android SDK (platform 35, build-tools 35.0.0).
 
 ```bash
-# bản debug
+# debug build
 ./gradlew assembleDebug
 
-# bản release đã ký: tạo keystore.properties ở thư mục gốc
+# signed release build: create keystore.properties in the project root
 #   storeFile=nova-leha-release.jks
 #   storePassword=...
 #   keyAlias=novaleha
@@ -65,72 +59,73 @@ Yêu cầu: JDK 17, Android SDK (platform 35, build-tools 35.0.0).
 ./gradlew assembleRelease
 ```
 
-APK nằm ở `app/build/outputs/apk/`.
+The APK is written to `app/build/outputs/apk/`. `keystore.properties` and `.jks` files are covered by `.gitignore` and must never be committed.
 
-> `keystore.properties` và tệp `.jks` đã có trong `.gitignore`, không đưa lên GitHub.
+## Notes for 1.3.0
 
-## Hướng dẫn bản 1.3.0
+Package `com.leha.nova`, versionCode 130, Android 8 and later. Install over an older build with the same signature to keep your data; avoid uninstalling if you want to preserve on-device login profiles.
 
-Gói Android `com.leha.nova`, versionCode 130, từ Android 8. Cài đè bản cũ cùng chữ ký để giữ dữ liệu. Tránh gỡ ứng dụng khi muốn giữ hồ sơ đăng nhập trên máy.
+### Multiple accounts
 
-### Dùng nhiều tài khoản
+- Tap the round avatar on the address bar, or open **Menu, Profiles**. In split mode, tap a pane's color number and choose **Profile**. Four built-in groups map to the four quick positions on a fresh install. Use **Add profile** for more groups, with a name and color; long-press a card to edit. Profiles are stored on-device only.
+- Selecting a profile applies it to the current pane. If that profile is already visible in another pane, focus moves there instead. Create one profile per account on the same website and sign in once in each. When WebView supports multi-profile, cookies and site storage stay separate per profile; extra profiles always require that support. For the four built-in groups, keep **Isolated login** enabled and reopen tabs in isolated mode if it was ever turned off. Without WebView multi-profile support, the four groups share cookies and the app shows a warning.
+- Each profile carries its own tab group, bookmarks, history, extension permissions, proxy assignment, zoom level and User-Agent. Unlabeled bookmarks and history from 1.2 land in the first profile. With tab restore enabled, regular URLs of hidden groups are saved; incognito tabs are never saved. Restoring after the app closes can drop unsubmitted forms or playback state.
+- **Authenticate on profile open** applies to added profiles, using the device screen lock or enrolled biometrics. When the app goes to background outside PiP, locked profiles return to a waiting list. This is a switch-time gate only: names and colors remain visible, files are not separately encrypted, and it does not replace the app lock. Enable the full app lock to protect the four built-in groups and shared data. Lock settings do not travel with backup files.
+- At most four panes run at once. The number of extra profiles depends on memory, storage and WebView. Panes share the Android system, default IP, notes, collections library, home screen, downloads, proxy server list and general settings. Use Android autofill for passwords; the app never copies passwords or cookies to another device. Some sites restrict WebView sign-in or require re-authentication.
 
-- Chạm ảnh đại diện hình tròn trên thanh địa chỉ hoặc vào **Menu → Hồ sơ**. Trong chế độ chia màn, chạm số màu của một ô rồi chọn **Hồ sơ**. Bốn nhóm có sẵn tương ứng với bốn vị trí nhanh khi mới cài. Dùng **Thêm hồ sơ** để tạo thêm nhóm, nhập tên và chọn màu. Nhấn giữ một thẻ để sửa. Hồ sơ chỉ lưu trên thiết bị.
-- Chọn một hồ sơ để dùng tại ô hiện tại. Nếu hồ sơ đã hiển thị trong ô khác, ứng dụng chuyển trọng tâm sang đó. Tạo hồ sơ phụ cho mỗi tài khoản trên cùng một website. Đăng nhập lần đầu trong từng hồ sơ. Khi WebView hỗ trợ nhiều hồ sơ, cookie và bộ nhớ trang của từng hồ sơ riêng biệt. Các hồ sơ bổ sung luôn yêu cầu WebView hỗ trợ tính năng này. Với bốn nhóm có sẵn, hãy giữ **Tách phiên đăng nhập** bật và mở lại tab trong chế độ tách nếu đã từng tắt. Khi WebView không hỗ trợ, bốn nhóm này dùng chung cookie và ứng dụng hiện cảnh báo.
-- Mỗi hồ sơ có nhóm tab, dấu trang, lịch sử, quyền tiện ích, gán proxy, mức thu phóng và User-Agent riêng. Dấu trang và lịch sử từ bản 1.2 chưa có nhãn sẽ vào hồ sơ đầu tiên. Khi bật khôi phục tab, ứng dụng lưu các URL thường của cả nhóm đang ẩn. Không lưu tab ẩn danh. Việc khôi phục trang sau khi đóng ứng dụng có thể làm mất biểu mẫu chưa gửi hoặc trạng thái phát.
-- Tùy chọn **Xác thực khi mở hồ sơ** dành cho các hồ sơ thêm mới. Dùng khóa màn hình hoặc sinh trắc học đã đăng ký trên máy. Khi ra nền ngoài PiP, hồ sơ có khóa được đưa về danh sách chờ. Đây là lớp chặn khi chuyển hồ sơ. Tên và màu vẫn hiện. Khóa không mã hóa riêng các tệp và không thay thế khóa ứng dụng. Nên bật khóa toàn ứng dụng để bảo vệ cả bốn nhóm ban đầu và dữ liệu dùng chung. Thông tin khóa không đi theo tệp sao lưu.
-- Tối đa bốn ô hoạt động đồng thời. Số hồ sơ bổ sung phụ thuộc bộ nhớ, dung lượng và WebView. Các ô dùng chung Android, IP mặc định, ghi chú, thư viện bộ sưu tập, trang chủ, tệp tải, danh sách máy chủ proxy và cài đặt chung. Dùng dịch vụ tự điền của Android cho mật khẩu. Ứng dụng không sao chép mật khẩu hay cookie sang thiết bị khác. Trang web có thể giới hạn đăng nhập trong WebView hoặc yêu cầu xác thực lại.
+### Quick controls
 
-### Điều khiển nhanh
+- The **Menu** uses icons with short labels. Tap the two-line icon next to Settings to pick small list, large list, two-row, three-row or expanded grid; two- and three-row modes scroll horizontally. The choice is remembered.
+- The **side panel** opens from the tab count or the home-screen side-panel button. A vertical icon rail switches between tab manager, layout, notes, collections, bookmarks, history and Gemini. On screens 760 dp and wider the panel can pin beside the page.
+- **Split screen** runs one to four browser panes. Pick a layout and drag the divider to set a 15-85% ratio. Each pane has a fixed color number, its own address bar, tab group, WebView back history, per-domain zoom and device profile. Tap the color number for pane options; commands hidden in a narrow pane remain available there. The top-right button maximizes a pane and restores the previous layout; long-press hides the pane. Bottom controls act on the pane with the colored border.
+- In the side panel, choosing a hidden pane's color number brings its whole tab group back to the current position; choosing a visible pane's number moves focus. Wide, tall panes also show a horizontally scrolling tab strip. **Close all** in the tab manager only closes the current group's tabs. Opening a page beside another copies the URL into the target profile.
+- **Isolated login** is on by default for new tabs when Android System WebView supports multi-profile. If a shared-cookie warning appears, update WebView and restart; do not use panes for accounts that need isolation while the warning is shown. These are browser profiles inside one Android app: the OS, real device identifiers, default IP, downloads, notes, home data and app permissions are still shared.
+- **Device** changes the User-Agent for a pane or for one site inside it: desktop, iPad, foldable phone, iPhone, Pixel 9, Galaxy S24 or a custom string. **Zoom** runs 50% to 250% in 5% steps; fixed-layout pages may not scale exactly.
+- **Notes** support titles, rich text, links and file attachments. The image icon picks multiple images at once; the paperclip picks multiple files. Images sit below the content in a 2-5 column grid depending on width, up to three rows per page. Tap to view large, swipe to move between images, long-press to open externally; the x button removes an image when you press **Save**. Practical limits depend on memory, storage and the file picker.
 
-- **Menu** dùng icon và nhãn ngắn. Chạm biểu tượng hai thanh ngang cạnh nút Cài đặt để chọn danh sách nhỏ, danh sách lớn, hai dòng, ba dòng hoặc lưới mở rộng. Với hai hoặc ba dòng, vuốt ngang để xem tiếp. Ứng dụng ghi nhớ kiểu đã chọn.
-- **Bảng bên** mở bằng số tab hoặc nút Bảng bên trên trang chủ. Dải icon dọc mở quản lý tab, bố cục, ghi chú, bộ sưu tập, dấu trang, lịch sử và Gemini. Màn hình rộng từ 760 dp có thể ghim bảng bên cạnh trang.
-- **Chia màn** cho phép dùng một đến bốn ô trình duyệt. Chọn sơ đồ, kéo vạch chia để chỉnh tỷ lệ 15–85%. Mỗi ô có số màu cố định, thanh địa chỉ, nhóm tab, lịch sử quay lại của WebView, mức zoom theo tên miền và thiết bị riêng. Chạm số màu để mở tùy chọn ô. Nếu ô hẹp, các lệnh ẩn bớt vẫn dùng được từ đây. Chạm nút góc phải để phóng to và trở về bố cục cũ. Bấm giữ nút này để ẩn ô. Các nút dưới màn hình tác động đến ô đang có viền màu.
-- Trong bảng bên, chọn số màu của ô đang ẩn để đưa cả nhóm tab trở lại vị trí hiện tại. Chọn số của ô đang hiển thị để chuyển trọng tâm. Khi ô đủ rộng và cao, các tab còn xuất hiện thành dải cuộn ngang. **Đóng tất cả** trong trình quản lý tab chỉ đóng các tab của nhóm hiện tại. Mở trang cạnh bên tạo bản sao URL trong hồ sơ đích.
-- **Tách đăng nhập** bật mặc định cho các tab mới khi Android System WebView hỗ trợ nhiều hồ sơ. Nếu xuất hiện cảnh báo dùng chung cookie, hãy cập nhật WebView và khởi động lại. Không dùng các ô cho nhiều tài khoản cần cách ly khi có cảnh báo. Đây là các hồ sơ trình duyệt trong một ứng dụng Android. Hệ điều hành, thông tin thiết bị thật, IP mặc định, danh sách tải, ghi chú, dữ liệu trang chủ và quyền ứng dụng vẫn dùng chung.
-- **Thiết bị** đổi User-Agent của ô hoặc một website trong ô đó. Có các lựa chọn máy tính, iPad, điện thoại gập, iPhone, Pixel 9, Galaxy S24 và chuỗi tùy chỉnh. **Zoom** từ 50 đến 250% theo bước 5%. Trang có bố cục cố định có thể không đổi đúng tỷ lệ.
-- **Ghi chú** có tiêu đề, định dạng văn bản, chèn liên kết và đính kèm tệp. Chạm biểu tượng ảnh để chọn nhiều ảnh cùng lúc. Chạm kẹp giấy để chọn nhiều tệp. Ảnh nằm dưới nội dung theo lưới 2–5 cột tùy chiều rộng, mỗi trang tối đa ba hàng. Chạm để xem lớn, vuốt đổi ảnh, giữ để mở bằng ứng dụng ngoài. Dấu × gỡ ảnh khi nhấn **Lưu**. Giới hạn thực tế phụ thuộc bộ nhớ, dung lượng máy và ứng dụng chọn tệp.
+### Downloads and video capture
 
-### Tải xuống và bắt video
+- Open **Downloads** from the menu. **Images on page** shows thumbnails for individual or bulk selection; long-press opens an image in a new tab. Previews may use extra data. **Downloaded and downloading files** opens the task list.
+- Tap **Capture video** or **Rescan video** after the page starts playing. Detection combines media elements, media URLs, metadata and WebView-observed requests. Specs come from the player, a 1 KB Range request for size, and the HLS playlist for duration. Filters hide short, light or small-frame clips; **Show short clips** overrides them. Two or more direct files can download as a group. HLS and DASH have their own stream selection and export flow.
+- **Quick link download** accepts HTTP(S) file URLs and posts from Facebook, X, Instagram, VK and other sites; Android Share works too. Posts open in a tab and get scanned for media, sometimes requiring sign-in and pressing play first. The blocklist accepts exact URLs or domains, one per line; a domain also covers its subdomains.
+- **Playback** uses Media3 ExoPlayer for compatible MP4, HLS and DASH, with full screen, pinch zoom, seek where the source allows it, and brightness/volume gestures. PiP and background playback depend on the device, system settings and app permissions. Set the sleep timer before playing to stop automatically.
+- **Clip trimming** accepts seconds, minutes:seconds or hours:minutes:seconds and saves MP4 via Media3 Transformer. Keep the app open and leave room in temporary storage. Trimming and DASH export suit finite, non-DRM sources with compatible codecs; results vary by format and device.
+- **HLS download** lets you pick a quality and saves the existing MPEG-TS segments; it does not record live streams continuously. **Wi-Fi only downloads** restricts connections: system downloads follow the condition set at creation time, while HLS and clip export re-check on each new request, so losing Wi-Fi can fail a task. With **HLS subtitles** enabled, the app looks for Vietnamese and English WebVTT tracks declared in the master playlist and saves them as separate `.vtt` files; multi-segment subtitles can drift.
+- Only download content you have the right to keep. No site is guaranteed to work: DRM, internal blob URLs, expired access tokens, unsupported formats, separate sign-in requirements or server refusals can all break download or playback. Media3 playback and export use a direct connection and do not carry profile cookies or per-pane proxy settings.
 
-- Chọn **Tải xuống** trong menu. Chạm **Ảnh trên trang** để xem ảnh thu nhỏ, chọn từng ảnh hoặc tất cả. Giữ ảnh để mở trong tab mới. Có thể tốn thêm lưu lượng để hiển thị ảnh xem trước. **Tệp đã tải và đang tải** mở danh sách tác vụ.
-- Chạm **Bắt video** hoặc **Quét lại video** sau khi trang đã phát. Danh sách dựa vào phần tử video, audio, đường dẫn media, siêu dữ liệu và yêu cầu WebView quan sát được. Thông số lấy từ trình phát, yêu cầu Range 1 KB cho dung lượng và danh sách HLS cho thời lượng. Cài đặt lọc giúp ẩn clip ngắn, nhẹ hoặc khung hình nhỏ. Chọn **Hiện cả clip ngắn** khi cần. Khi có từ hai tệp trực tiếp, có thể tải cả nhóm. HLS và DASH có quy trình chọn luồng và xuất riêng.
-- **Tải nhanh liên kết** nhận URL HTTP(S) của tệp hoặc bài đăng trên Facebook, X, Instagram, VK và các trang khác. Cũng có thể dùng Chia sẻ của Android. Bài đăng mở trong tab rồi quét phương tiện, đôi khi cần đăng nhập và bấm phát. Danh sách chặn hỗ trợ URL cụ thể hoặc tên miền, mỗi dòng một mục. Tên miền áp dụng cả cho tên miền phụ.
-- **Phát** dùng Media3 ExoPlayer cho MP4, HLS và DASH tương thích. Hỗ trợ chế độ toàn màn hình, phóng bằng hai ngón tay, tua khi nguồn cho phép, chỉnh sáng và âm lượng. PiP và phát nền phụ thuộc thiết bị, cài đặt hệ thống và quyền ứng dụng. Chọn hẹn giờ trước khi phát để tự dừng.
-- **Cắt clip** nhập số giây, phút:giây hoặc giờ:phút:giây và lưu MP4 bằng Media3 Transformer. Giữ ứng dụng mở, bảo đảm bộ nhớ tạm còn chỗ. Cắt hoặc xuất DASH phù hợp với video có điểm kết thúc, nguồn trực tiếp không có DRM và codec tương thích. Kết quả tùy định dạng và thiết bị.
-- **Tải HLS** cho phép chọn chất lượng rồi lưu phân đoạn MPEG-TS hiện có. Không ghi liên tục luồng Live. Bật **Chỉ tải qua Wi-Fi** để giới hạn kết nối tải. Với tác vụ đã bắt đầu, tệp tải hệ thống tuân theo điều kiện đã đặt lúc tạo, HLS và xuất clip kiểm tra lại khi mở yêu cầu mới. Mất Wi-Fi có thể làm tác vụ thất bại. Khi bật **Phụ đề HLS**, ứng dụng tìm phụ đề WebVTT tiếng Việt và Anh mà danh sách chính công bố và lưu thành tệp .vtt riêng. Phụ đề nhiều đoạn có thể lệch mốc thời gian.
-- Chỉ tải nội dung bạn có quyền lưu. Không bảo đảm tải được mọi trang. DRM, đường dẫn blob nội bộ, mã truy cập hết hạn, định dạng không hỗ trợ, yêu cầu đăng nhập riêng hoặc máy chủ từ chối có thể khiến tải hoặc phát thất bại. Phát và xuất qua Media3 dùng kết nối trực tiếp, không mang cookie hồ sơ hoặc proxy riêng của ô.
+### Home screen and library
 
-### Trang chủ và thư viện
+- On the home screen, tap the signature to edit it. Create folders, add shortcuts, or long-press a shortcut to change its folder. **Arrange** enables drag and drop. **Add to home screen** from the menu pre-fills the current page title and URL.
+- **Collections** saves URLs with title, folder, tags and notes. Type a folder name when saving; separate multiple tags with commas. Filter by folder or search with `#tag`. Tap an item to open, edit, move or delete it. Room stores page metadata and links; page content still needs a network connection.
 
-- Trên trang chủ, chạm chữ ký để sửa. Tạo thư mục rồi thêm lối tắt hoặc nhấn giữ lối tắt để sửa thư mục. Chọn **Sắp xếp** để kéo thả. Khi chọn **Thêm vào trang chủ** từ menu, ứng dụng điền tiêu đề và URL của trang đang mở.
-- Mở **Bộ sưu tập** để lưu URL kèm tiêu đề, thư mục, thẻ và ghi chú. Nhập tên thư mục khi lưu. Nhập nhiều thẻ cách nhau bằng dấu phẩy. Lọc bằng tên thư mục hoặc tìm theo `#thẻ`. Chạm mục đã lưu để mở, sửa, chuyển hoặc xóa. Room lưu thông tin trang và liên kết. Nội dung trang web vẫn cần kết nối mạng.
 ### Gemini
 
-Vào **Cài đặt → Gemini AI**, lấy khóa cá nhân tại [Google AI Studio](https://aistudio.google.com/apikey) và nhập vào ứng dụng. Mặc định dùng `gemini-flash-latest`. Có thể điền mã mô hình mà tài khoản của bạn hỗ trợ. Mức suy luận áp dụng cho dòng Gemini 2.5. Không dùng lại khóa của bản cũ. Hạn mức và phí phụ thuộc tài khoản Google.
+Go to **Settings, Gemini AI**, get a personal key from [Google AI Studio](https://aistudio.google.com/apikey) and enter it in the app. The default model is `gemini-flash-latest`; you can enter any model code your account supports. The reasoning level applies to the Gemini 2.5 line. Do not reuse a key from an older build. Quotas and pricing depend on your Google account.
 
-Khi gửi câu hỏi về trang, văn bản, địa chỉ và tiêu đề trang có thể được gửi đến Google Gemini. Tránh gửi dữ liệu nhạy cảm. Hội thoại kết thúc khi đóng bảng trợ lý.
+When you ask about a page, its text, address and title may be sent to Google Gemini. Avoid sending sensitive data. The conversation ends when the assistant panel closes.
 
-### Sao lưu và khôi phục
+### Backup and restore
 
-1. Vào **Sao lưu và khôi phục → Xuất sao lưu**. Chọn bộ nhớ trên máy hoặc Google Drive trong trình chọn tệp Android. Để hiện Drive, cần cài và đăng nhập ứng dụng Drive có hỗ trợ trình chọn tệp. Thao tác này là sao lưu theo yêu cầu, không tự đồng bộ.
-2. Đặt mật khẩu riêng cho tệp `.nova`, ít nhất 8 ký tự. Cất mật khẩu ở nơi an toàn. Đợi thông báo hoàn tất và kiểm tra Drive đã tải tệp lên.
-3. Khi cần, chọn **Khôi phục sao lưu**, chọn tệp và nhập mật khẩu. Khôi phục ghi đè dữ liệu tương ứng. Hãy sao lưu trạng thái hiện tại trước. Với tệp JSON gốc bản 1.0.0, để trống mật khẩu. Chỉ nhập tệp do bạn tạo và tin cậy.
-4. Đảm bảo còn đủ chỗ cho tệp tạm cùng các tệp đính kèm đã giải nén. Đóng các tác vụ tải tệp đang chạy trước khi khôi phục. Sau khi khôi phục, cấp lại quyền cho các tiện ích cần thiết.
+1. Open **Backup and restore, Export backup**. Pick local storage or Google Drive in the Android file picker; Drive appears only when the Drive app with picker support is installed and signed in. Backup is on demand, not automatic sync.
+2. Set a dedicated password for the `.nova` file, at least 8 characters, and store it somewhere safe. Wait for the completion notice and confirm the upload finished in Drive.
+3. To restore, choose **Restore backup**, pick the file and enter the password. Restore overwrites the corresponding data, so back up the current state first. For original 1.0.0 JSON files, leave the password empty. Only import files you created and trust.
+4. Leave enough space for temporary files and extracted attachments, and close running download tasks before restoring. Re-grant extension permissions afterwards.
 
-Tệp .nova dùng PBKDF2-HMAC-SHA256 với salt ngẫu nhiên và AES-256-GCM theo khối. Bao gồm các tùy chọn thông thường, lịch sử, dấu trang, trang chủ, cặp tab, tab thường khi bật khôi phục tab, tỷ lệ, thông tin từng website, bộ sưu tập, ghi chú và tệp đính kèm, bộ lọc, hồ sơ proxy gồm thông tin xác thực, tiện ích và danh sách tải xuống. Bản sao không chứa bản thân tệp đã tải xuống ngoài ứng dụng. Tệp JSON cũ có thể chứa thông tin proxy dạng rõ.
+`.nova` files use PBKDF2-HMAC-SHA256 with a random salt and chunked AES-256-GCM. A backup includes general preferences, history, bookmarks, home screen, tab pairs, regular tabs when tab restore is on, ratios, per-site data, collections, notes and attachments, filters, proxy profiles including credentials, extensions and the download list. It does not contain the downloaded files themselves. Legacy JSON backups may hold proxy credentials in plain text.
 
-Khóa API, mã PIN, cài đặt khóa, tab ẩn danh, quyền tiện ích, cookie, mật khẩu web và bộ nhớ riêng của website không được chuyển bằng bản sao. Cài đè có cùng chữ ký giúp giữ hồ sơ WebView trên thiết bị. Dùng dịch vụ tự động điền của Android để giảm việc nhập lại mật khẩu. Từng website có thể yêu cầu đăng nhập lại hoặc xác thực nhiều bước.
+API keys, PINs, lock settings, incognito tabs, extension permissions, cookies, web passwords and per-site private storage are not transferred. Installing over the same signature keeps WebView profiles on the device. Use Android autofill to reduce re-entering passwords; individual sites may still require sign-in or multi-factor authentication.
 
-### Tiện ích
+### Extensions
 
-Mở **Tiện ích mở rộng → Nhập tiện ích ZIP**. Chọn ZIP có `manifest.json` ở gốc, phiên bản manifest 2 hoặc 3, chứa `content_scripts` với `matches` và các tệp CSS hoặc JS. Sau khi cài, mở website tương thích, vào lại bảng tiện ích rồi cấp quyền cho từng địa chỉ gốc. Tắt quyền hoặc gỡ tiện ích trong cùng bảng. Tải lại các tab khác đang mở để thay đổi có hiệu lực.
+Open **Extensions, Import extension ZIP**. The ZIP must contain `manifest.json` at its root, manifest version 2 or 3, with `content_scripts` declaring `matches` and CSS or JS files. After installing, open a compatible site, return to the extension panel and grant permission per origin. Revoke or remove extensions in the same panel. Reload other open tabs for changes to take effect.
 
-Tiện ích chạy trong ngữ cảnh trang chính sau khi tải và có thể đọc, sửa nội dung website được cấp quyền. Chỉ dùng mã nguồn tin cậy. Không chạy trong tab ẩn danh. Giới hạn mỗi gói là 4 MiB sau giải nén và 256 tệp. Không hỗ trợ cài trực tiếp từ Chrome Web Store, CRX, API chrome.*, tiện ích nền, service worker hay toàn bộ tính năng của trình duyệt Chromium trên máy tính.
+Extensions run in the main page context after load and can read and modify sites they are granted. Only use code you trust. They do not run in incognito tabs. Limits are 4 MiB unpacked and 256 files per package. There is no direct Chrome Web Store install, CRX support, `chrome.*` API, background extension, service worker, or full desktop Chromium feature set.
 
-Ví dụ CSS đi kèm trong `examples/reading`. Để thử, nén trực tiếp hai tệp trong thư mục này thành ZIP, cài và bật trên một trang có đoạn văn.
+A sample CSS extension ships in `examples/reading`: zip the two files in that folder directly, install it, and enable it on a page with paragraphs to try it.
 
-## Kiểm tra mã hóa trên JDK 17
+## Checks
+
+Encryption check on JDK 17:
 
 ```bash
 mkdir -p build/checks
@@ -138,37 +133,34 @@ javac -d build/checks app/src/main/java/com/leha/nova/data/BackupCipher.java che
 java -cp build/checks BackupTest
 ```
 
-## Kiểm thử giao diện Android
+Android UI tests: `./gradlew testDebugUnitTest` covers profiles, tabs, history, bookmarks, image grids, menu modes, video data handling and phone/tablet layouts under Robolectric on Android 15. Screenshots land in `app/build/snapshots/`; WebView content and the system keyboard do not render in that environment.
 
-Chạy `./gradlew testDebugUnitTest` để kiểm tra hồ sơ, tab, lịch sử, dấu trang, lưới ảnh, các chế độ menu, xử lý dữ liệu video và bố cục điện thoại, máy tính bảng bằng Robolectric cho Android 15. Ảnh kết quả nằm trong `app/build/snapshots/`. Nội dung WebView và bàn phím hệ thống không được hiển thị trong môi trường này.
+Home screen check: with Node.js, Playwright and Chromium available, run `node checks/home.cjs` from the project root. Set `CHROMIUM` if the executable is not at `/usr/bin/chromium`. The check uses sample data and a mocked Android bridge at five widths.
 
-## Kiểm tra trang chủ
+Video scan check: `node checks/media.cjs` runs against sample data, no external sites required.
 
-Khi có Node.js, Playwright và Chromium, chạy `node checks/home.cjs` ở thư mục gốc. Đặt biến `CHROMIUM` nếu tệp thực thi nằm ngoài `/usr/bin/chromium`. Bài kiểm tra dùng dữ liệu mẫu và mô phỏng cầu nối Android ở năm chiều rộng.
+## Technical Notes
 
-## Ghi chú kỹ thuật
+- The first pane uses the WebView global proxy. Other panes load pages through their own proxy for GET requests; form submissions (POST) go through the first pane's proxy.
+- Per-pane session isolation needs a recent Android System WebView with multi-profile support.
 
-- Vị trí đầu tiên dùng proxy toàn cục của WebView. Các màn khác tải trang qua proxy riêng (yêu cầu GET); gửi biểu mẫu (POST) đi qua proxy của màn 1.
-- Tách phiên mỗi màn cần Android System WebView bản mới (hỗ trợ multi-profile).
-- Chạy `node checks/media.cjs` để kiểm tra quét video bằng dữ liệu mẫu. Không cần truy cập website bên ngoài.
-
-## Cấu trúc mã nguồn
+## Source Layout
 
 ```
 app/src/main/java/com/leha/nova/
-  BrowserActivity.kt   màn hình chính
-  browser/             tab, WebView client, phiên làm việc
-  ui/                  thanh địa chỉ, chia màn, các bảng chọn
-  proxy/               proxy và DNS qua HTTPS
-  adblock/             bộ chặn quảng cáo
-  media/               toàn màn hình, phát nền, tải xuống
-  ai/                  trợ lý AI
-  tools/               tìm trong trang, chế độ đọc, chụp màn hình, đọc to
-  home/                trang chủ
+  BrowserActivity.kt   main screen
+  browser/             tabs, WebView client, sessions
+  ui/                  address bar, split screen, pickers
+  proxy/               proxy and DNS over HTTPS
+  adblock/             ad blocker
+  media/               full screen, background playback, downloads
+  ai/                  AI assistant
+  tools/               find in page, reader mode, screenshot, read-aloud
+  home/                home screen
   security/ settings/ data/ core/
-app/src/main/assets/   trang chủ và các script trang
+app/src/main/assets/   home screen and page scripts
 ```
 
-## Giấy phép
+## License
 
-Copyright © 2026 Le Ha. Phát hành theo giấy phép Apache License 2.0 — xem `LICENSE`.
+Copyright (c) 2026 Le Ha. Released under the Apache License 2.0; see `LICENSE`.
