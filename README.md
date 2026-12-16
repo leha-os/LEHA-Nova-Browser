@@ -1,4 +1,4 @@
-# Nova LEHA Browser
+# LEHA Nova Browser
 
 **by Le Ha**
 
